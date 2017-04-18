@@ -1,6 +1,6 @@
 ## ブランドアイデンティティ
 
-- ロゴ
+- [ロゴ](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%AD%E3%82%B4)
 - メッセージ
 
 ## カラー
