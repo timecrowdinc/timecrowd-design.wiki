@@ -38,4 +38,4 @@
 
 ## その他
 
-- 機能の追加について
+- [機能の追加について](https://github.com/ruffnote/timecrowd-design/wiki/%E6%A9%9F%E8%83%BD%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
