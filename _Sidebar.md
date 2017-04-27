@@ -22,7 +22,7 @@
 - 新規作成
 - [保存](https://github.com/ruffnote/timecrowd-design/wiki/%E4%BF%9D%E5%AD%98)
 - [削除](https://github.com/ruffnote/timecrowd-design/wiki/%E5%89%8A%E9%99%A4)
-- エラー
+- [エラー](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A8%E3%83%A9%E3%83%BC)
 - ローディング
 - 通知
 
