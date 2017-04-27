@@ -16,7 +16,7 @@
 ### 共通パターン
 
 - [ブロックごとの役割](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8%E3%81%AE%E5%BD%B9%E5%89%B2)
-- アクション
+- [アクション](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
 - 設定と編集
 - 保存
 - 確認と警告
