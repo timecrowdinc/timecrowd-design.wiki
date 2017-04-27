@@ -33,6 +33,10 @@
 
 - [時刻と時間](https://github.com/ruffnote/timecrowd-design/wiki/%E6%99%82%E5%88%BB%E3%81%A8%E6%99%82%E9%96%93)
 
+## 用語
+
+- 用語集
+
 ## その他
 
 - [機能の追加について](https://github.com/ruffnote/timecrowd-design/wiki/%E6%A9%9F%E8%83%BD%E3%81%AE%E8%BF%BD%E5%8A%A0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
