@@ -1,6 +1,6 @@
 ## BI
 
-- [ロゴ](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%AD%E3%82%B4)
+- ロゴ
 - [ブランドメッセージ](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8)
 
 ## カラー
