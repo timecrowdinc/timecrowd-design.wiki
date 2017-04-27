@@ -32,7 +32,7 @@
 
 ## データ形式
 
-- 時刻と時間
+- [時刻と時間](https://github.com/ruffnote/timecrowd-design/wiki/%E6%99%82%E5%88%BB%E3%81%A8%E6%99%82%E9%96%93)
 
 ## その他
 
