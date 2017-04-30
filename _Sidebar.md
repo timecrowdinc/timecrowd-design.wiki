@@ -8,13 +8,15 @@
 - ロゴ
 - [ブランドメッセージ](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8)
 
-## カラー
+## 基本
 
 - [カラー](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%AB%E3%83%A9%E3%83%BC)
-
-## タイポグラフィ
-
-- フォント
+- タイポグラフィ
+- アイコン
+- グリッドシステム
+- インタラクション
+- アニメーション
+- デザインリソースの利用
 
 ## UIパターン
 
