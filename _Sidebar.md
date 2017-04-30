@@ -10,6 +10,7 @@
 
 ## 基本
 
+- トーン＆マナー全般
 - [カラー](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%AB%E3%83%A9%E3%83%BC)
 - タイポグラフィ
 - アイコン
