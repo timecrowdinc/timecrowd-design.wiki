@@ -15,7 +15,7 @@
 - タイポグラフィ
 - [アイコン](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3)リッドシステム
 - インタラクション
-- [アニメーション](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)パターン
+- [アニメーション](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 
 ### 共通パターン
 
