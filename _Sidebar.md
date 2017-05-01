@@ -13,8 +13,7 @@
 - トーン＆マナー全般
 - [カラー](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%AB%E3%83%A9%E3%83%BC)
 - タイポグラフィ
-- アイコン
-- グリッドシステム
+- [アイコン](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3)リッドシステム
 - インタラクション
 - アニメーション
 
