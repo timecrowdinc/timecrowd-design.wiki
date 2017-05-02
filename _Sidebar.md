@@ -22,6 +22,7 @@
 - [ブロックごとの役割](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8%E3%81%AE%E5%BD%B9%E5%89%B2)
 - [ナビゲーション](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%8A%E3%83%93%E3%82%B2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 - [アクション](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
+- 複数の場所からの呼び出し
 - [行えない操作](https://github.com/ruffnote/timecrowd-design/wiki/%E8%A1%8C%E3%81%88%E3%81%AA%E3%81%84%E6%93%8D%E4%BD%9C)
 - [保存](https://github.com/ruffnote/timecrowd-design/wiki/%E4%BF%9D%E5%AD%98)
 - [削除(破壊的操作)](https://github.com/ruffnote/timecrowd-design/wiki/%E5%89%8A%E9%99%A4(%E7%A0%B4%E5%A3%8A%E7%9A%84%E6%93%8D%E4%BD%9C))
@@ -31,7 +32,8 @@
 
 ### 個別パターン
 
-- タスク
+- [ユーザー](https://github.com/ruffnote/timecrowd-design/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC)
+- [タスク](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%BF%E3%82%B9%E3%82%AF)
 
 ## データ形式
 
