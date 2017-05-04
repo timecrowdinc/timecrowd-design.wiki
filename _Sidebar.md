@@ -24,7 +24,7 @@
 - [アクション](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)
 - 複数の場所からの呼び出し
 - [行えない操作](https://github.com/ruffnote/timecrowd-design/wiki/%E8%A1%8C%E3%81%88%E3%81%AA%E3%81%84%E6%93%8D%E4%BD%9C)
-- 初期値
+- [初期値の表示](https://github.com/ruffnote/timecrowd-design/wiki/%E5%88%9D%E6%9C%9F%E5%80%A4%E3%81%AE%E8%A1%A8%E7%A4%BA)
 - [保存](https://github.com/ruffnote/timecrowd-design/wiki/%E4%BF%9D%E5%AD%98)
 - [削除(破壊的操作)](https://github.com/ruffnote/timecrowd-design/wiki/%E5%89%8A%E9%99%A4(%E7%A0%B4%E5%A3%8A%E7%9A%84%E6%93%8D%E4%BD%9C))
 - [エラー](https://github.com/ruffnote/timecrowd-design/wiki/%E3%82%A8%E3%83%A9%E3%83%BC)
